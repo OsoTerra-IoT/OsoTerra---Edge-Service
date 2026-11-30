@@ -58,3 +58,6 @@ python -m venv .venv
 ```bash
 .venv/Scripts/python -m pytest -q
 ```
+
+## Documentation
+Technical stories, architecture (C4), reading lifecycle, domain model and API reference are in [docs/README.md](docs/README.md).
