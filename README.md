@@ -36,7 +36,7 @@ Example request from the device:
 ## Configuration
 | Variable | Default | Meaning |
 |---|---|---|
-| `PLATFORM_BASE_URL` | `http://localhost:8080` | OsoSense RESTful API (Railway in production). |
+| `PLATFORM_BASE_URL` | `http://localhost:8080` | OsoSense RESTful API (Render in production: `https://ososense-backend.onrender.com`). |
 | `EDGE_API_KEY` | `local-edge-key` | Key sent in `X-Edge-Api-Key`; must match the platform. |
 | `EDGE_DEVICES` | `OS-014:1:os-014-device-key` | `code:platformDeviceId:deviceApiKey[:calibration]`, comma-separated. |
 | `EDGE_DATABASE_PATH` | `ososense-edge.db` | SQLite buffer. |
